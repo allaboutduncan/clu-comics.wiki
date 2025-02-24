@@ -2,7 +2,7 @@
 ![GitHub Release](https://img.shields.io/github/v/release/allaboutduncan/comic-utils)
 ![GitHub commits since latest release](https://img.shields.io/github/commits-since/allaboutduncan/comic-utils/latest)
 
-![Comic Library Utilities (CLU)](images/clu-logo-360.png "Comic Library Utilities")
+![Comic Library Utilities (CLU)](https://github.com/allaboutduncan/comic-utils/raw/main/images/clu-logo-360.png "Comic Library Utilities")
 
 # Introduction
 
